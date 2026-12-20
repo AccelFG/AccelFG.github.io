@@ -1,4 +1,4 @@
-const CACHE_NAME = "mixtape-v1";
+const CACHE_NAME = "mixtape-v2";
 const CORE_ASSETS = [
   "./",
   "./index.html",
